@@ -1,11 +1,11 @@
 # 💻 Programming Language Updates
 
-Last updated: Fri Dec  4 17:10:18 UTC 2026
+Last updated: Wed Dec  9 23:32:39 UTC 2026
 
 - NYT &gt; Technology
-- Nvidia’s Future Is One of Unrelenting Scrutiny
-- Scams, Lawsuits and Data Centers: The Man Married to Alice Huang
-- Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest
-- Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?
-- Can A.I. Help You Get a Second Date?
-- The Public Interrogation of Jensen Huang
+- Nvidia Outlines New Risks to Its Business in Filing
+- How Anthropic’s AI Discovery Ignited a Race to Protect the Internet
+- Could A.I. Help Struggling American Farmers?
+- Are A.I. Cameras the Future of Farming?
+- House Votes to Ban Sales of Chinese Cars in the U.S.
+- This Was the Year A.I. in Documentaries Became (Worryingly) Widespread
