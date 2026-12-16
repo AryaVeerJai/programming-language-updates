@@ -1,11 +1,11 @@
 # 💻 Programming Language Updates
 
-Last updated: Sat Dec 12 01:41:16 UTC 2026
+Last updated: Wed Dec 16 19:00:43 UTC 2026
 
 - NYT &gt; Technology
-- Nvidia’s Stock Erases Gains Since Jensen Huang’s Return
-- Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling
-- Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China
-- This Was the Year A.I. in Documentaries Became (Worryingly) Widespread
-- Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders
-- New Permitting Law Will Lead to More Power Lines and Pipelines
+- Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’
+- Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns
+- States Sue A.I. Companies Over ‘Ultrahazardous Activity’
+- How Hackers Are Stealing Your Deepest Secrets
+- Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.
+- Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists
