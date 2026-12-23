@@ -1,11 +1,11 @@
 # 💻 Programming Language Updates
 
-Last updated: Fri Dec 18 15:08:43 UTC 2026
+Last updated: Wed Dec 23 15:52:53 UTC 2026
 
 - NYT &gt; Technology
-- CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?
-- Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction
-- How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules
-- 2026: The Most Surprising Year Ever in Tech
-- Stocks Rally After Weeks of Steep Losses
-- Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips
+- Inside Elon Musk’s Relationship With Jensen Huang
+- U.S. Chips Powered Iranian Drones That Attacked American Forces
+- Chip Export Bills Could Reorder Trade and Risk Retaliation
+- The Chaos of Amazon Is Staring Right at Us
+- Are We Starting to Talk Like Chatbots?
+- Season’s Greetings! With an Assist From A.I.
