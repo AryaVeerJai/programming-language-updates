@@ -1,11 +1,11 @@
 # 💻 Programming Language Updates
 
-Last updated: Wed Dec 23 15:52:53 UTC 2026
+Last updated: Fri Dec 25 15:50:56 UTC 2026
 
 - NYT &gt; Technology
-- Inside Elon Musk’s Relationship With Jensen Huang
-- U.S. Chips Powered Iranian Drones That Attacked American Forces
-- Chip Export Bills Could Reorder Trade and Risk Retaliation
-- The Chaos of Amazon Is Staring Right at Us
-- Are We Starting to Talk Like Chatbots?
-- Season’s Greetings! With an Assist From A.I.
+- OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding
+- How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling
+- Google’s A.I. Agent Has Arrived. Try These 5 Tasks.
+- A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]
+- ‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More
+- Have You Found These Features in Your Phone’s Web Browser?
