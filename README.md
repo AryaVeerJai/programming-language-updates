@@ -1,11 +1,11 @@
 # 💻 Programming Language Updates
 
-Last updated: Fri Dec 25 15:50:56 UTC 2026
+Last updated: Wed Dec 30 16:18:35 UTC 2026
 
 - NYT &gt; Technology
-- OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding
-- How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling
-- Google’s A.I. Agent Has Arrived. Try These 5 Tasks.
-- A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]
-- ‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More
-- Have You Found These Features in Your Phone’s Web Browser?
+- A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang
+- How Megaspeed Became a Conduit for Nvidia Chips to China
+- How Elon Musk Copied Anthropic’s A.I. and Got Caught
+- Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims
+- At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant
+- Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence
